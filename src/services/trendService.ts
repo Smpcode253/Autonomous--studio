@@ -1,0 +1,1 @@
+// trendService.ts content goes here
