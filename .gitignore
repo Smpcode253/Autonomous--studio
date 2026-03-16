@@ -1,4 +1,16 @@
-# .gitignore content goes here
 node_modules/
 dist/
 *.log
+npm-debug.log*
+
+# Environment secrets
+.env
+.env.local
+.env.*.local
+
+# Generated output and database
+output/
+data/
+
+# OS
+.DS_Store
