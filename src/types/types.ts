@@ -1,1 +1,9 @@
-// types content goes here
+export type JobType =
+  | "topic"
+  | "script"
+  | "thumbnail"
+  | "voice"
+  | "visual"
+  | "mix"
+  | "render"
+  | "publish"
